@@ -1,0 +1,19 @@
+Vonage.Test/Video/AudioConnector/Start/Data/ShouldSerializeWithOptionalValues-request.json
+  s_3f00a9b7526777::t_09a3ff18cd7df7 24-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "466bede1bde2cbd4d11db0d2b5b6465bca9bf72c",
+  "prompts": {},
+  "sessions": {
+    "s_3f00a9b7526777": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_12dc6a43-528a-4a7f-8b3b-3313d55f9f89",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
