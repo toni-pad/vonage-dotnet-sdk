@@ -1,0 +1,36 @@
+Vonage.Test/Video/AudioConnector/Start/RequestBuilderTest.cs
+  s_3f00a9b7526777::t_45a285376b5953 104-115
+Vonage/Video/AudioConnector/Start/StartRequest.cs
+  s_3f00a9b7526777::t_95d5b170081ba5 89-91,190,195,200
+  s_3f00a9b7526777::t_5b18979fa62b63 92-94
+  s_3f00a9b7526777::t_1db07f70263d11 187-189
+  s_3f00a9b7526777::t_9ea3875ff7988f 191-194
+  s_3f00a9b7526777::t_0e194e56f76922 196-199
+  s_3f00a9b7526777::t_20dae217b3a498 201-203
+Vonage/Video/AudioConnector/Start/StartRequestBuilder.cs
+  s_3f00a9b7526777::t_ae7457e6d1c4ed 21
+  s_3f00a9b7526777::t_d23096ffcef9db 187-193
+  s_3f00a9b7526777::t_9011c51d9bd52a 42
+  s_3f00a9b7526777::t_5be31c08638110 71-72
+  s_3f00a9b7526777::t_0f64caf41acee9 194
+Vonage.Test/Video/AudioConnector/Start/Data/ShouldSerializeWithOptionalValues-request.json
+  s_3f00a9b7526777::t_45786dc401ba20 16
+Vonage.Test/Video/AudioConnector/Start/SerializationTest.cs
+  s_3f00a9b7526777::t_ed61d89aa2ec3c 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "bbd404e17527bad34ac746fb719bbb81c4fc27a0",
+  "prompts": {},
+  "sessions": {
+    "s_3f00a9b7526777": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_12dc6a43-528a-4a7f-8b3b-3313d55f9f89",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
