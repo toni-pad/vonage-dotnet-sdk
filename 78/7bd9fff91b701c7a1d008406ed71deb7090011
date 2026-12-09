@@ -1,0 +1,19 @@
+Vonage.Test/SubAccounts/GetTransfers/Credit/SerializationTest.cs
+  s_3f00a9b7526777::t_318fde3aebf8e7 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "787bd9fff91b701c7a1d008406ed71deb7090011",
+  "prompts": {},
+  "sessions": {
+    "s_3f00a9b7526777": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_12dc6a43-528a-4a7f-8b3b-3313d55f9f89",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
